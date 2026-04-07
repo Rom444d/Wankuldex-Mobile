@@ -1,4 +1,5 @@
-import {View, Text, ScrollView, Dimensions, useColorScheme} from "react-native";
+import { Image } from 'expo-image'
+import {View, Text, ScrollView, Dimensions, useColorScheme, StyleSheet} from "react-native";
 
 // Récupère la largeur de l'écran
 const screenWidth = Dimensions.get("window").width;
@@ -42,7 +43,7 @@ export default function CollectionScreen() {
                     <View
                         key={card}
                         // Styles conditionnels pour les cartes en fonction du thème
-                        className={`rounded-xl border-2 items-center justify-center shadow-sm ${
+                        className={`rounded-xl border-2 items-center justify-center shadow-sm overflow-hidden ${
                             isDark
                                 ? "bg-slate-800 border-slate-700 shadow-lg"
                                 : "bg-gray-100 border-gray-200"
@@ -53,6 +54,7 @@ export default function CollectionScreen() {
                             height: cardHeight,
                         }}
                     >
+
                         {/* Numéro de la carte */}
                         <Text
                             className={`font-bold text-sm ${
@@ -61,6 +63,14 @@ export default function CollectionScreen() {
                         >
                             #{card}
                         </Text>
+
+                        {/* Carte de test */}
+                        <Image
+                            source="https://cdn.shopify.com/s/files/1/0683/2055/9412/files/Wankul_GP_S2_028.webp"
+                            style={StyleSheet.absoluteFill}
+                            contentFit="cover"
+                            transition={500}
+                        />
                     </View>
                 ))}
             </View>
