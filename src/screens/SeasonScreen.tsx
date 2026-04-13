@@ -1,5 +1,5 @@
-import { View, Text, TouchableOpacity, useColorScheme } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import {Text, TouchableOpacity, useColorScheme} from 'react-native';
+import {SafeAreaView} from 'react-native-safe-area-context';
 
 export default function SeasonScreen({navigation}: any) {
     const colorScheme = useColorScheme();
